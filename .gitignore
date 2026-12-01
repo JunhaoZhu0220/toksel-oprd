@@ -1,0 +1,24 @@
+# Build output and run artifacts
+/dist/
+/logs/
+/outputs/
+/.cache/
+checkpoints/
+rollouts/
+oprd_src/
+wandb/
+*.pt
+*.safetensors
+*.bin
+*.parquet
+!/oprd/datasets/**/*.parquet
+*.zip
+# Local files
+__pycache__/
+*.pyc
+.DS_Store
+hpc
+.hpcenv
+.hpcignore
+.ruff_cache/
+.claude/
